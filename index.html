@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKSSEGUI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SKSSEGUI</h1>
+  <button onclick="logout()">Sair</button>
+</header>
+
+<div class="container" id="loginScreen">
+  <div class="card">
+    <h2>Login</h2>
+    <input type="text" id="user" placeholder="Usuário">
+    <input type="password" id="pass" placeholder="Senha">
+    <button onclick="login()">Entrar</button>
+  </div>
+</div>
+
+<div class="dashboard hidden" id="dashboard">
+  <div class="box">
+    <h3>Pedidos</h3>
+    <span>152</span>
+  </div>
+
+  <div class="box">
+    <h3>Clientes</h3>
+    <span>89</span>
+  </div>
+
+  <div class="box">
+    <h3>Online</h3>
+    <span>24</span>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
